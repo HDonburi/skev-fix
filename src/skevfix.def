@@ -1,0 +1,9 @@
+LIBRARY dinput8
+EXPORTS
+    DirectInput8Create = SKEV_DirectInput8Create
+    DllCanUnloadNow = SKEV_DllCanUnloadNow PRIVATE
+    DllGetClassObject = SKEV_DllGetClassObject PRIVATE
+    DllRegisterServer = SKEV_DllRegisterServer PRIVATE
+    DllUnregisterServer = SKEV_DllUnregisterServer PRIVATE
+    GetdfDIJoystick = SKEV_GetdfDIJoystick
+    SKEVFix_Marker

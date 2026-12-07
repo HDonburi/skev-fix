@@ -1,0 +1,2 @@
+# keep every file byte for byte as committed (line endings included)
+* -text
